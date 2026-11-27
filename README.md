@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi, I'm gnawbit — I build developer tools, apps & automation.
 
-<!--
-**gnawbit/gnawbit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔨 Currently building
 
-Here are some ideas to get you started:
+**[TabRetake](https://github.com/gnawbit/tabretake)** — demo videos as code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Screen recordings rot the moment your UI changes. TabRetake treats a demo like code: an editable JSON story (clicks, typing, drags, zooms, captions) renders a 1080p MP4, a README GIF, and a 9:16 launch video — re-render in seconds when the UI changes.
+
+- 100% local (Playwright + FFmpeg), no uploads, no telemetry
+- Agent Skill for Claude Code / Codex / Cursor
+- Listed in Awesome Agent Skills
+
+`npm install -g @gnawbit/tabretake`
+
+📫 Contact: devecarterios@gmail.com
